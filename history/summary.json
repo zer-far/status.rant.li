@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rant.li.ico",
     "slug": "rant-li",
     "status": "up",
-    "uptime": "99.39%",
+    "uptime": "99.40%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 686,
-    "timeDay": 1110,
-    "timeWeek": 1052,
-    "timeMonth": 1088,
-    "timeYear": 766,
+    "time": 687,
+    "timeDay": 1459,
+    "timeWeek": 1170,
+    "timeMonth": 1108,
+    "timeYear": 772,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 656,
+    "time": 655,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 514,
-    "timeYear": 618,
+    "timeMonth": 520,
+    "timeYear": 617,
     "dailyMinutesDown": {}
   }
 ]
