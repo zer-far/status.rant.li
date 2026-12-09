@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 686,
-    "timeDay": 1166,
-    "timeWeek": 1138,
-    "timeMonth": 1118,
-    "timeYear": 778,
+    "time": 685,
+    "timeDay": 878,
+    "timeWeek": 1137,
+    "timeMonth": 1109,
+    "timeYear": 780,
     "dailyMinutesDown": {}
   },
   {
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/plausible.farid.top.ico",
     "slug": "plausible",
     "status": "down",
-    "uptime": "99.94%",
+    "uptime": "99.95%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -31,8 +31,8 @@
     "time": 655,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 540,
-    "timeYear": 616,
+    "timeMonth": 543,
+    "timeYear": 615,
     "dailyMinutesDown": {}
   }
 ]
